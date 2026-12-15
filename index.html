@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imanul Aiman · Software Engineer</title>
+  <meta name="description" content="Imanul Aiman, a full-stack and mobile software engineer in Singapore. Flutter, Kotlin, Node.js, Azure and Cloudflare. Shipped production ordering and payment systems at Bev.Eat and built JomSG, a Singapore commuter app.">
+  <meta name="author" content="Imanul Aiman">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Imanul Aiman · Software Engineer">
+  <meta property="og:description" content="Full-stack and mobile engineer in Singapore. Production Flutter, Node.js and payment systems; builder of the JomSG commuter app.">
+  <meta property="og:image" content="https://aymanlerr.github.io/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    // Apply saved theme before paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Imanul Aiman",
+    "jobTitle": "Software Engineer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Singapore" },
+    "alumniOf": ["Republic Polytechnic", "Singapore Institute of Technology"],
+    "sameAs": ["https://www.linkedin.com/in/imanul-aiman", "https://github.com/aymanlerr"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand" aria-label="Imanul Aiman, back to top">
+        <span class="brand__mark" aria-hidden="true">IA</span>
+        <span class="brand__name">Imanul Aiman</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--small" href="assets/Imanul-Aiman-Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Software Engineer · Singapore</p>
+        <h1 class="hero__title reveal">
+          I build software people rely on, <em>at the counter</em> and <em>on the commute.</em>
+        </h1>
+        <p class="hero__lede reveal">
+          Full-stack and mobile engineer. I've shipped Flutter ordering apps, Node.js APIs and
+          NETS payment flows to production at hawker centres, and I build <a href="#work">JomSG</a>,
+          a Singapore commuter app for Android and iOS. Incoming BSc (Hons) Applied AI at SIT.
+        </p>
+        <div class="hero__cta reveal">
+          <a class="btn" href="#work">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="assets/Imanul-Aiman-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+        </div>
+
+        <dl class="facts reveal">
+          <div class="fact">
+            <dt>Production</dt>
+            <dd>1+ yr shipping to live hawker outlets</dd>
+          </div>
+          <div class="fact">
+            <dt>Payments</dt>
+            <dd>NETS integration, on site and after hours</dd>
+          </div>
+          <div class="fact">
+            <dt>Recognition</dt>
+            <dd>NETS Certificate of Appreciation, 2025</dd>
+          </div>
+          <div class="fact">
+            <dt>Diploma</dt>
+            <dd>Republic Polytechnic, GPA 3.70 / 4.0</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">01 · Featured project</p>
+          <h2 id="work-title">JomSG</h2>
+          <p class="section__sub">A Singapore commuter app for Android and iOS: bus arrivals, journey planning, MRT and weather. In Google Play closed testing ahead of public release.</p>
+        </header>
+
+        <div class="case">
+          <div class="case__media reveal">
+            <div class="phones" id="phones">
+              <figure class="phone phone--back">
+                <img src="assets/jomsg/now.webp" width="540" height="960" alt="JomSG Now screen showing nearby bus arrivals and the weather" loading="lazy">
+              </figure>
+              <figure class="phone phone--front">
+                <img id="phone-main" src="assets/jomsg/journey.webp" width="540" height="960" alt="JomSG journey screen with a route on the map and MRT legs" loading="lazy">
+              </figure>
+            </div>
+            <div class="thumbs" role="tablist" aria-label="App screens">
+              <button role="tab" aria-selected="true" data-src="assets/jomsg/journey.webp" data-alt="JomSG journey screen with a route on the map and MRT legs">Journey</button>
+              <button role="tab" aria-selected="false" data-src="assets/jomsg/bus_arrival.webp" data-alt="JomSG bus arrival screen with live times and bus occupancy">Bus</button>
+              <button role="tab" aria-selected="false" data-src="assets/jomsg/mrt_station.webp" data-alt="JomSG MRT station screen">MRT</button>
+              <button role="tab" aria-selected="false" data-src="assets/jomsg/carparks.webp" data-alt="JomSG carparks screen with available lots">Carparks</button>
+              <button role="tab" aria-selected="false" data-src="assets/jomsg/weather.webp" data-alt="JomSG weather screen with forecast and rain radar">Weather</button>
+            </div>
+          </div>
+
+          <div class="case__body">
+            <div class="meta reveal">
+              <span><strong>Role</strong> Co-developer</span>
+              <span><strong>Stack</strong> Flutter · Kotlin · Firebase · Cloudflare</span>
+              <a href="https://jomsg.jomdev.com" target="_blank" rel="noopener" class="link-arrow">jomsg.jomdev.com ↗</a>
+            </div>
+
+            <ol class="highlights">
+              <li class="reveal">
+                <h3>Journey planner that works offline</h3>
+                <p>Live buses, leave-at and arrive-by planning, and card fare estimates worked out from Public Transport Council fare tables. Routing runs in a long-lived worker isolate and falls back to saved timetables with no signal.</p>
+              </li>
+              <li class="reveal">
+                <h3>Native journey guide in Kotlin</h3>
+                <p>A location foreground service guides riders through each bus and train leg with the app closed (walk to the stop, your bus is coming, get off soon) using battery-aware GPS. Plus Android home-screen widgets for buses and the day ahead.</p>
+              </li>
+              <li class="reveal">
+                <h3>Edge backend on Cloudflare</h3>
+                <p>Cloudflare Workers and R2: token-authenticated APIs, ETag caching, rate-limit backoff against upstream government APIs, and Firebase Cloud Messaging alerts for train and traffic disruptions.</p>
+              </li>
+            </ol>
+
+            <ul class="stats reveal" aria-label="Project numbers">
+              <li><b>200+</b><span>commits</span></li>
+              <li><b>300+</b><span>Dart source files</span></li>
+              <li><b>4</b><span>languages: EN, MS, ZH, TA</span></li>
+              <li><b>0</b><span>ads or accounts</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Architecture -->
+        <figure class="arch reveal" aria-labelledby="arch-cap">
+          <figcaption id="arch-cap" class="arch__cap">
+            <span class="kicker">How it fits together</span>
+          </figcaption>
+          <div class="arch__grid">
+            <div class="arch__col">
+              <p class="arch__label">Client</p>
+              <div class="node node--accent">
+                <b>Flutter app</b>
+                <span>flutter_bloc · go_router</span>
+              </div>
+              <div class="node">
+                <b>Journey planner isolate</b>
+                <span>offline timetables · PTC fares</span>
+              </div>
+              <div class="node">
+                <b>Kotlin guide service</b>
+                <span>foreground GPS · widgets</span>
+              </div>
+            </div>
+            <div class="arch__arrow" aria-hidden="true"><span>HTTPS + app token</span></div>
+            <div class="arch__col">
+              <p class="arch__label">Edge</p>
+              <div class="node node--accent">
+                <b>Cloudflare Worker</b>
+                <span>auth · ETag · backoff</span>
+              </div>
+              <div class="node">
+                <b>R2 CDN</b>
+                <span>scheduled JSON datasets</span>
+              </div>
+              <div class="node">
+                <b>Firebase</b>
+                <span>FCM topics · Crashlytics</span>
+              </div>
+            </div>
+            <div class="arch__arrow" aria-hidden="true"><span>rate-limited</span></div>
+            <div class="arch__col">
+              <p class="arch__label">Sources</p>
+              <div class="node">
+                <b>LTA DataMall</b>
+                <span>bus arrivals · train status</span>
+              </div>
+              <div class="node">
+                <b>data.gov.sg</b>
+                <span>weather · haze · carparks</span>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">02 · Experience</p>
+          <h2 id="exp-title">Where I've shipped</h2>
+        </header>
+
+        <article class="job reveal">
+          <div class="job__side">
+            <h3 class="job__company">Bev.Eat Pte. Ltd.</h3>
+            <p class="job__role">Full-Stack Software Engineer</p>
+            <ul class="job__timeline">
+              <li><span>Part-time</span><time>Feb 2025 – May 2025</time></li>
+              <li><span>Intern</span><time>Mar 2024 – Jan 2025</time></li>
+            </ul>
+            <p class="job__ctx">F&amp;B ordering and payments for hawker centre outlets processing hundreds to thousands of transactions a day.</p>
+          </div>
+
+          <div class="job__body">
+            <div class="group">
+              <h4>Production engineering</h4>
+              <ul>
+                <li>Shipped regular production releases of <b>Flutter</b> ordering apps, <b>Node.js / Express</b> APIs and <b>Azure SQL</b> schemas.</li>
+                <li>Built the <b>drone delivery system</b> end to end on Singapore Polytechnic's drone API, and was a key contributor to the <b>voice ordering</b> system.</li>
+                <li>Led <b>system-level regression testing</b> across the team before every production release.</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h4>Payments</h4>
+              <ul>
+                <li>Built the core <b>transaction (CRUD) and payment token</b> flows for a joint SIT FinTech final year project.</li>
+                <li>Deployed to Azure and on site at hawker centres, and worked with the <b>NETS</b> team to fix payment issues, including after hours.</li>
+              </ul>
+            </div>
+            <div class="group">
+              <h4>Enablement &amp; teaching</h4>
+              <ul>
+                <li>Developed a <b>Backend API ORM coursework</b> from scratch in 2 months with no prior backend experience. It is now used to train polytechnic and university students who take on Bev.Eat projects.</li>
+                <li>Built a <b>NETS payment sandbox</b> app on OpenApiPaas for PolyFinTech workshops taught to RP, NYP, NP and SP students; audited the hackathon's NETS coursework and reviewed university teams' code line by line.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <div class="duo">
+          <article class="card reveal">
+            <p class="kicker">Recognition</p>
+            <h3>NETS Certificate of Appreciation <span class="muted">· 2025</span></h3>
+            <p>For developing the training systems used in the NETS PayTech workshops at the POLYFINTECH100 API Hackathon 2025.</p>
+          </article>
+          <article class="card reveal">
+            <p class="kicker">Education</p>
+            <ul class="edu">
+              <li>
+                <div><h3>Singapore Institute of Technology</h3><p>BSc (Hons) Applied Artificial Intelligence</p></div>
+                <span class="tag">Incoming AY2027</span>
+              </li>
+              <li>
+                <div><h3>Republic Polytechnic</h3><p>Diploma in Digital Design &amp; Development · GPA 3.70 / 4.0</p></div>
+                <span class="tag">Apr 2025</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">03 · Skills</p>
+          <h2 id="skills-title">Toolkit</h2>
+          <p class="section__sub">What I've used in production or in shipped projects.</p>
+        </header>
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>Mobile</h3>
+            <ul class="chips">
+              <li>Flutter</li><li>Dart</li><li>Kotlin</li><li>Java</li><li>flutter_bloc</li><li>Firebase</li><li>Google Maps</li>
+            </ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Backend &amp; data</h3>
+            <ul class="chips">
+              <li>Node.js</li><li>Express.js</li><li>TypeScript</li><li>Sequelize</li><li>REST APIs</li><li>SQL Server</li><li>Azure SQL</li><li>Microsoft Azure</li><li>Cloudflare Workers</li>
+            </ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Web &amp; tools</h3>
+            <ul class="chips">
+              <li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Git</li><li>GitHub Actions</li><li>Python</li><li>Figma</li>
+            </ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Quality</h3>
+            <ul class="chips">
+              <li>Unit testing</li><li>System testing</li><li>Regression testing</li><li>Code review</li><li>CI pipelines</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__inner reveal">
+        <p class="kicker">04 · Contact</p>
+        <h2 id="contact-title">Let's build something <em>useful.</em></h2>
+        <p class="section__sub">I'm happy to talk about software engineering roles, internships and interesting problems.</p>
+        <div class="contact__links">
+          <a class="btn" href="mailto:syariman.2005@gmail.com">syariman.2005@gmail.com</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/imanul-aiman" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn--ghost" href="https://github.com/aymanlerr" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> Imanul Aiman · Woodlands, Singapore</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
